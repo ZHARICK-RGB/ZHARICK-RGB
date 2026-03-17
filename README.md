@@ -1,9 +1,9 @@
-###Hi there 👋
+
 
 
 **ZHARICK-RGB/ZHARICK-RGB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Hola :
+Hola, buenas tardes 
 
 - 🔭 Mi nombre es zharick actualmente tengo 18 años  ...
 - 🌱 Estudio ingenieria en sistemas 
@@ -15,7 +15,7 @@ Hola :
 
 
 
-![foto perfil](https://mexico.unir.net/wp-content/uploads/sites/6/2022/09/que-hace-programador.jpg)
+
 [https://img.shields.io/badge/github-repo-blue?logo=github] 
 [mi github](https://github.com/ZHARICK-RGB)
 [github stats] 
